@@ -9,14 +9,16 @@ An end-to-end data analysis project on 3.3 million grocery orders: loading, insp
 ## Dashboard
 
 Four pages with a shared sidebar for navigation and three slicers (customer segment, time of day, department) that stay in sync across pages.
-
-|Overview|Products|
-|-|-|
-|!\[Overview](screenshots/page1\_overview.png)|!\[Products](screenshots/page2\_products.png)|
-
-|Customers|Shopping Time|
-|-|-|
-|!\[Customers](screenshots/page3\_customers.png)|!\[Shopping Time](screenshots/page4\_shopping\_time.png)|
+<table>
+  <tr>
+    <td align="center"><b>Overview</b><br><img src="screenshots/page1_overview.png" width="420"></td>
+    <td align="center"><b>Products</b><br><img src="screenshots/page2_products.png" width="420"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Customers</b><br><img src="screenshots/page3_customers.png" width="420"></td>
+    <td align="center"><b>Shopping Time</b><br><img src="screenshots/page4_shopping_time.png" width="420"></td>
+  </tr>
+</table>
 
 |Page|Question it answers|
 |-|-|
@@ -118,6 +120,7 @@ If `COPY` says "Permission denied", the PostgreSQL service cannot read that fold
 If your files are in another folder: Home > Transform data > Edit parameters > `DataFolder`.
 
 [`powerbi/check\_values.md`](powerbi/check_values.md) lists the number every card and chart should show.
+
 
 ## Project structure
 
