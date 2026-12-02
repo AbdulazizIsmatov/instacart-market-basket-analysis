@@ -8,6 +8,8 @@ An end-to-end data analysis project on 3.3 million grocery orders: loading, insp
 
 ## Dashboard
 
+**Download the dashboard:** [instacart_dashboard.pbix](https://github.com/AbdulazizIsmatov/instacart-market-basket-analysis/releases/latest). Open it in Power BI Desktop. The data is already inside, so there is nothing to refresh.
+
 Four pages with a shared sidebar for navigation and three slicers (customer segment, time of day, department) that stay in sync across pages.
 <table>
   <tr>
@@ -113,13 +115,9 @@ If `COPY` says "Permission denied", the PostgreSQL service cannot read that fold
 
 **2. Open the dashboard**
 
-1. Check that the four files are in `C:\\instacart\\clean\_data`.
-2. Open `powerbi/InstacartDashboard/InstacartDashboard.pbip` in Power BI Desktop.
-3. Click **Refresh** on the Home tab and wait for the data to load.
+The quickest way: download `instacart_dashboard.pbix` from the [Releases page](https://github.com/AbdulazizIsmatov/instacart-market-basket-analysis/releases/latest) and open it in Power BI Desktop. The data is already inside.
 
-If your files are in another folder: Home > Transform data > Edit parameters > `DataFolder`.
-
-[`powerbi/check\_values.md`](powerbi/check_values.md) lists the number every card and chart should show.
+To rebuild it from your own database instead: check that the four files are in `C:\instacart\clean_data`, open `powerbi/InstacartDashboard/InstacartDashboard.pbip`, and click **Refresh** on the Home tab. If your files are in another folder: Home > Transform data > Edit parameters > `DataFolder`.
 
 
 ## Project structure
@@ -139,7 +137,6 @@ sql/
 sql\_results/                 one CSV per query
 screenshots/                 dashboard pages
 powerbi/
-  InstacartDashboard/        the Power BI project (open the .pbip file)
   data\_model.md              tables, relationships, schema diagram
   measures.dax               the 19 DAX measures
   dashboard\_blueprint.md     every visual: type, fields, position, formatting
