@@ -1,0 +1,5 @@
+hour_bucket,orders,pct_of_orders,avg_basket_size
+Morning,1108224,33.12,10.19
+Afternoon,1359023,40.62,10.12
+Evening,717903,21.46,9.84
+Night,160933,4.81,10.60

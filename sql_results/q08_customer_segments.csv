@@ -1,0 +1,4 @@
+customer_segment,customers,pct_of_customers,orders,pct_of_orders,items,pct_of_items,avg_basket_size,avg_days_between_orders,reorder_rate_pct
+New,49404,23.96,207197,6.19,2001432,5.92,9.66,19.62,27.06
+Regular,107125,51.95,1168866,34.93,11722507,34.66,10.03,15.63,47.13
+Loyal,49680,24.09,1970020,58.88,20095167,59.42,10.20,7.69,69.12

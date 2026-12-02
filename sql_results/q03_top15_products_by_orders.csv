@@ -1,0 +1,16 @@
+product_name,department,orders,pct_of_all_orders,reorder_rate_pct
+Banana,Produce,491291,14.68,84.51
+Bag of Organic Bananas,Produce,394930,11.80,83.38
+Organic Strawberries,Produce,275577,8.24,77.82
+Organic Baby Spinach,Produce,251705,7.52,77.45
+Organic Hass Avocado,Produce,220877,6.60,79.76
+Organic Avocado,Produce,184224,5.51,76.14
+Large Lemon,Produce,160792,4.81,69.77
+Strawberries,Produce,149445,4.47,69.98
+Limes,Produce,146660,4.38,68.19
+Organic Whole Milk,Dairy eggs,142813,4.27,83.10
+Organic Raspberries,Produce,142603,4.26,76.92
+Organic Yellow Onion,Produce,117716,3.52,69.80
+Organic Garlic,Produce,113936,3.41,68.20
+Organic Zucchini,Produce,109412,3.27,68.94
+Organic Blueberries,Produce,105026,3.14,63.13

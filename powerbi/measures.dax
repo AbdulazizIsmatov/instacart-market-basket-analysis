@@ -1,0 +1,71 @@
+// DAX measures of the Instacart dashboard (the same definitions as in the model).
+// Format is given after each description.
+
+// Number of orders. Counted on the fact table so every slicer (also product slicers) affects it.  Format: Whole number
+Total Orders = DISTINCTCOUNT ( order_items[order_id] )
+
+// Number of customers who bought something in the current filter.  Format: Whole number
+Total Customers = DISTINCTCOUNT ( order_items[user_id] )
+
+// Number of items sold = rows of the fact table.  Format: Whole number
+Total Items = COUNTROWS ( order_items )
+
+// Number of different products that were sold.  Format: Whole number
+Products Ordered = DISTINCTCOUNT ( order_items[product_id] )
+
+// Average items per order. DIVIDE returns blank instead of an error when there are no orders.  Format: Decimal, 2 places
+Avg Basket Size = DIVIDE ( [Total Items], [Total Orders] )
+
+// Items the customer had bought before (reordered is 1 or 0, so SUM counts the 1s).  Format: Whole number
+Reordered Items = SUM ( order_items[reordered] )
+
+// Items bought by the customer for the first time.  Format: Whole number
+First-Time Items = [Total Items] - [Reordered Items]
+
+// Share of items that are repeat purchases.  Format: Percentage, 1 place
+Reorder Rate = DIVIDE ( [Reordered Items], [Total Items] )
+
+// How many times a product was the first item put in the cart.  Format: Whole number
+First in Cart Items = CALCULATE ( [Total Items], order_items[add_to_cart_order] = 1 )
+
+// Of the orders containing the product, how often it was the first item.  Format: Percentage, 1 place
+First in Cart Rate = DIVIDE ( [First in Cart Items], [Total Items] )
+
+// Average orders placed by one customer.  Format: Decimal, 2 places
+Avg Orders per Customer = DIVIDE ( [Total Orders], [Total Customers] )
+
+// Average days since the customer's previous order. AVERAGE skips the blanks of first orders. CROSSFILTER lets a product or department slicer reach the orders table for this one measure.  Format: Decimal, 2 places
+Avg Days Between Orders =
+CALCULATE (
+    AVERAGE ( orders[days_since_prior_order] ),
+    CROSSFILTER ( order_items[order_id], orders[order_id], BOTH )
+)
+
+// Share of orders placed by Loyal customers. KEEPFILTERS respects the segment slicer instead of overwriting it.  Format: Percentage, 1 place
+Loyal Share of Orders =
+DIVIDE (
+    CALCULATE ( [Total Orders], KEEPFILTERS ( customers[customer_segment] = "Loyal" ) ),
+    [Total Orders]
+)
+
+// Share of orders placed on Saturday (6) or Sunday (0).  Format: Percentage, 1 place
+Weekend Share of Orders =
+DIVIDE (
+    CALCULATE ( [Total Orders], KEEPFILTERS ( orders[order_dow] IN { 0, 6 } ) ),
+    [Total Orders]
+)
+
+// Orders that have a previous order (everything except a customer's first order). Used for the 'days since previous order' chart so first orders do not show up as a blank bar.  Format: Whole number
+Repeat Orders = CALCULATE ( [Total Orders], KEEPFILTERS ( NOT ISBLANK ( orders[days_since_prior_order] ) ) )
+
+// Reorder Rate, but only for a customer's 1st to 30th order. Later order numbers have few customers and make the line noisy, so they return blank and the chart stops at 30.  Format: Percentage, 1 place
+Reorder Rate (First 30 Orders) = CALCULATE ( [Reorder Rate], KEEPFILTERS ( orders[order_number] <= 30 ) )
+
+// Share of all items shown in the visual. ALLSELECTED removes the filter of the visual's own rows but keeps the slicers.  Format: Percentage, 2 places
+% of Total Items = DIVIDE ( [Total Items], CALCULATE ( [Total Items], ALLSELECTED () ) )
+
+// Share of all orders. Use it with day, hour or segment. Not with products or departments: one order contains many of them, so the shares would add up to more than 100%.  Format: Percentage, 1 place
+% of Total Orders = DIVIDE ( [Total Orders], CALCULATE ( [Total Orders], ALLSELECTED () ) )
+
+// Share of all customers. Use it with customer_segment.  Format: Percentage, 1 place
+% of Total Customers = DIVIDE ( [Total Customers], CALCULATE ( [Total Customers], ALLSELECTED () ) )

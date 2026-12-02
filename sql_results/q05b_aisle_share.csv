@@ -1,0 +1,135 @@
+aisle,department,items,pct_of_items,running_pct_of_items
+Fresh fruits,Produce,3792661,11.21,11.21
+Fresh vegetables,Produce,3568630,10.55,21.77
+Packaged vegetables fruits,Produce,1843806,5.45,27.22
+Yogurt,Dairy eggs,1507583,4.46,31.68
+Packaged cheese,Dairy eggs,1021462,3.02,34.70
+Milk,Dairy eggs,923659,2.73,37.43
+Water seltzer sparkling water,Beverages,878150,2.60,40.02
+Chips pretzels,Snacks,753739,2.23,42.25
+Soy lactosefree,Dairy eggs,664493,1.96,44.22
+Bread,Bakery,608469,1.80,46.02
+Refrigerated,Beverages,599109,1.77,47.79
+Frozen produce,Frozen,545107,1.61,49.40
+Ice cream ice,Frozen,521101,1.54,50.94
+Crackers,Snacks,478430,1.41,52.36
+Energy granola bars,Snacks,473835,1.40,53.76
+Eggs,Dairy eggs,472009,1.40,55.15
+Lunch meat,Deli,412087,1.22,56.37
+Frozen meals,Frozen,408520,1.21,57.58
+Baby food formula,Babies,395654,1.17,58.75
+Fresh herbs,Produce,393793,1.16,59.91
+Cereal,Breakfast,393787,1.16,61.08
+Soft drinks,Beverages,373816,1.11,62.18
+Fresh dips tapenades,Deli,370827,1.10,63.28
+Soup broth bouillon,Canned goods,361573,1.07,64.35
+Juice nectars,Beverages,348283,1.03,65.38
+Baking ingredients,Pantry,339780,1.00,66.38
+Cream,Dairy eggs,330358,0.98,67.36
+Other creams cheeses,Dairy eggs,320827,0.95,68.31
+Nuts seeds dried fruit,Snacks,319019,0.94,69.25
+Hot dogs bacon sausage,Meat seafood,318468,0.94,70.19
+Candy chocolate,Snacks,312020,0.92,71.12
+Canned jarred vegetables,Canned goods,309716,0.92,72.03
+Spreads,Pantry,301502,0.89,72.92
+Packaged produce,Produce,289488,0.86,73.78
+Canned meals beans,Canned goods,282088,0.83,74.61
+Dry pasta,Dry goods pasta,277935,0.82,75.44
+Butter,Dairy eggs,264892,0.78,76.22
+Breakfast bakery,Bakery,260621,0.77,76.99
+Tea,Beverages,258717,0.77,77.75
+Oils vinegars,Pantry,256086,0.76,78.51
+Paper goods,Household,255690,0.76,79.27
+Cookies cakes,Snacks,244045,0.72,79.99
+Frozen breakfast,Frozen,242492,0.72,80.71
+Condiments,Pantry,231792,0.69,81.39
+Pasta sauce,Dry goods pasta,228123,0.67,82.07
+Spices seasonings,Pantry,221371,0.65,82.72
+Coffee,Beverages,215467,0.64,83.36
+Instant foods,Dry goods pasta,210604,0.62,83.98
+Frozen appetizers sides,Frozen,203452,0.60,84.58
+Tortillas flat bread,Bakery,201650,0.60,85.18
+Fruit vegetable snacks,Snacks,182498,0.54,85.72
+Asian foods,International,173614,0.51,86.23
+Popcorn jerky,Snacks,170441,0.50,86.74
+Frozen pizza,Frozen,169879,0.50,87.24
+Hot cereal pancake mixes,Breakfast,164516,0.49,87.72
+Grains rice dried goods,Dry goods pasta,150323,0.44,88.17
+Poultry counter,Meat seafood,134722,0.40,88.57
+Tofu meat alternatives,Deli,134597,0.40,88.97
+Cleaning products,Household,124371,0.37,89.33
+Packaged poultry,Meat seafood,124045,0.37,89.70
+Buns rolls,Bakery,118069,0.35,90.05
+Pickled goods olives,Pantry,117521,0.35,90.40
+Preserved dips spreads,Pantry,113879,0.34,90.73
+Doughs gelatins bake mixes,Pantry,110847,0.33,91.06
+Energy sports drinks,Beverages,108357,0.32,91.38
+Granola,Breakfast,105762,0.31,91.69
+Frozen vegan vegetarian,Frozen,104096,0.31,92.00
+Salad dressing toppings,Pantry,104050,0.31,92.31
+Prepared meals,Deli,103165,0.31,92.61
+Laundry,Household,98990,0.29,92.91
+Dish detergents,Household,98797,0.29,93.20
+Canned fruit applesauce,Canned goods,91193,0.27,93.47
+Specialty cheeses,Dairy eggs,86364,0.26,93.72
+Latino foods,International,78495,0.23,93.96
+Unknown,Unknown,77396,0.23,94.19
+Frozen meat seafood,Frozen,75083,0.22,94.41
+Breakfast bars pastries,Breakfast,75004,0.22,94.63
+Prepared soups salads,Deli,74864,0.22,94.85
+Meat counter,Meat seafood,74046,0.22,95.07
+Canned meat seafood,Canned goods,70287,0.21,95.28
+Honeys syrups nectars,Pantry,69790,0.21,95.48
+Food storage,Household,68852,0.20,95.69
+Soap,Personal care,66832,0.20,95.89
+Oral hygiene,Personal care,66819,0.20,96.08
+Cat food care,Pets,66306,0.20,96.28
+Marinades meat preparation,Pantry,65415,0.19,96.47
+Beers coolers,Alcohol,50496,0.15,96.62
+Vitamins supplements,Personal care,47028,0.14,96.76
+Plates bowls cups flatware,Household,45307,0.13,96.89
+Body lotions soap,Personal care,42905,0.13,97.02
+Frozen breads doughs,Frozen,41740,0.12,97.14
+Refrigerated pudding desserts,Dairy eggs,39420,0.12,97.26
+Fresh pasta,Dry goods pasta,38355,0.11,97.37
+Protein meal replacements,Personal care,38211,0.11,97.49
+Other,Other,38086,0.11,97.60
+Trail mix snack mix,Snacks,37053,0.11,97.71
+Red wines,Alcohol,36424,0.11,97.82
+Bakery desserts,Bakery,36372,0.11,97.93
+Dog food care,Pets,35915,0.11,98.03
+Packaged meat,Meat seafood,35391,0.10,98.14
+Trash bags liners,Household,33702,0.10,98.24
+Hair care,Personal care,33482,0.10,98.33
+White wines,Alcohol,31646,0.09,98.43
+Seafood counter,Meat seafood,30726,0.09,98.52
+Spirits,Alcohol,29069,0.09,98.61
+Digestion,Personal care,28078,0.08,98.69
+Cold flu allergy,Personal care,27407,0.08,98.77
+Diapers wipes,Babies,25714,0.08,98.85
+Baking supplies decor,Pantry,24786,0.07,98.92
+Mint gum,Snacks,23626,0.07,98.99
+Cocoa drink mixes,Beverages,22276,0.07,99.05
+Packaged seafood,Meat seafood,21840,0.06,99.12
+Air fresheners candles,Household,20918,0.06,99.18
+Feminine care,Personal care,20801,0.06,99.24
+Frozen dessert,Frozen,20241,0.06,99.30
+Muscles joints pain relief,Personal care,19580,0.06,99.36
+More household,Household,18405,0.05,99.41
+Bulk dried fruits vegetables,Bulk,18093,0.05,99.47
+Bulk grains rice dried goods,Bulk,17839,0.05,99.52
+Indian foods,International,16620,0.05,99.57
+Deodorants,Personal care,15673,0.05,99.62
+Facial care,Personal care,12915,0.04,99.65
+Kosher foods,International,12426,0.04,99.69
+Ice cream toppings,Snacks,11706,0.03,99.73
+Specialty wines champagnes,Alcohol,11659,0.03,99.76
+First aid,Personal care,11411,0.03,99.79
+Shave needs,Personal care,10876,0.03,99.83
+Skin care,Personal care,10698,0.03,99.86
+Kitchen supplies,Household,9620,0.03,99.89
+Eye ear care,Personal care,9522,0.03,99.91
+Baby bath body care,Babies,8909,0.03,99.94
+Baby accessories,Babies,8466,0.03,99.97
+Beauty,Personal care,6455,0.02,99.98
+Frozen juice,Frozen,5147,0.02,100.00

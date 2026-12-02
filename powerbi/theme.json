@@ -1,0 +1,113 @@
+{
+  "name": "Instacart Purple",
+  "dataColors": [
+    "#4B1D8F",
+    "#8E5BD9",
+    "#B79CE8",
+    "#3A1A6E",
+    "#A54BC9",
+    "#D6C6F2",
+    "#6B2FA0",
+    "#C9B8EA"
+  ],
+  "background": "#F1ECF9",
+  "foreground": "#2D1B4E",
+  "tableAccent": "#6B2FA0",
+  "maximum": "#4B1D8F",
+  "center": "#B79CE8",
+  "minimum": "#EDE5FA",
+  "good": "#2E9E6B",
+  "neutral": "#B79CE8",
+  "bad": "#C2415D",
+  "textClasses": {
+    "callout": {
+      "fontSize": 26,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#4B1D8F"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#3B1A6B"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#3B1A6B"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#5A4A78"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#F1ECF9"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#F1ECF9"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#3B1A6B"
+              }
+            },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#7A4BD8"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#4B1D8F"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

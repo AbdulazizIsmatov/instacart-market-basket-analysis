@@ -1,0 +1,64 @@
+department,rank_in_department,product_name,orders
+Alcohol,1,Sauvignon Blanc,8541
+Alcohol,2,Cabernet Sauvignon,6352
+Alcohol,3,Chardonnay,6346
+Babies,1,Baby Food Stage 2 Blueberry Pear & Purple Carrot,9103
+Babies,2,Spinach Peas & Pear Stage 2 Baby Food,8303
+Babies,3,Gluten Free SpongeBob Spinach Littles,7342
+Bakery,1,100% Whole Wheat Bread,63114
+Bakery,2,Organic Bread with 21 Whole Grains,23944
+Bakery,3,Ezekiel 4:9 Bread Organic Sprouted Whole Grain,18487
+Beverages,1,Sparkling Water Grapefruit,79245
+Beverages,2,Spring Water,58312
+Beverages,3,Lime Sparkling Water,48512
+Breakfast,1,Honey Nut Cheerios,27959
+Breakfast,2,Organic Old Fashioned Rolled Oats,20887
+Breakfast,3,Raisin Bran Cereal,16015
+Bulk,1,Dried Mango,10596
+Bulk,2,Organic Rolled Oats,6639
+Bulk,3,Organic Black Mission Figs,2918
+Canned goods,1,Organic Black Beans,39577
+Canned goods,2,Organic Garbanzo Beans,31196
+Canned goods,3,No Salt Added Black Beans,29174
+Dairy eggs,1,Organic Whole Milk,142813
+Dairy eggs,2,Organic Half & Half,79006
+Dairy eggs,3,Half & Half,71641
+Deli,1,Original Hummus,74172
+Deli,2,Uncured Genoa Salami,43261
+Deli,3,Organic Extra Firm Tofu,30310
+Dry goods pasta,1,Marinara Sauce,20752
+Dry goods pasta,2,Organic Tomato Basil Pasta Sauce,17596
+Dry goods pasta,3,Spaghetti,16453
+Frozen,1,Blueberries,58269
+Frozen,2,Organic Broccoli Florets,34248
+Frozen,3,Organic Whole Strawberries,32658
+Household,1,100% Recycled Paper Towels,29047
+Household,2,Sustainably Soft Bath Tissue,19052
+Household,3,Aluminum Foil,11181
+International,1,Organic Sea Salt Roasted Seaweed Snacks,10690
+International,2,Taco Seasoning,9397
+International,3,New Mexico Taco Skillet Sauce For Chicken,4904
+Meat seafood,1,Boneless Skinless Chicken Breasts,52369
+Meat seafood,2,Ground Turkey Breast,27679
+Meat seafood,3,Boneless Skinless Chicken Breast,23533
+Other,1,Roasted Almond Butter,4150
+Other,2,Light CocoWhip! Coconut Whipped Topping,1622
+Other,3,93/7 Ground Beef,1358
+Pantry,1,Extra Virgin Olive Oil,52323
+Pantry,2,Creamy Almond Butter,22340
+Pantry,3,Creamy Peanut Butter,21024
+Personal care,1,Lavender Hand Soap,6199
+Personal care,2,Lemon Verbena Hand Soap,5142
+Personal care,3,Cotton Swabs,4455
+Pets,1,Grain Free Chicken Formula Cat Food,1893
+Pets,2,Grain Free Turkey & Salmon Formula Cat Food,1602
+Pets,3,Instant Action Cat Litter,1565
+Produce,1,Banana,491291
+Produce,2,Bag of Organic Bananas,394930
+Produce,3,Organic Strawberries,275577
+Snacks,1,Lightly Salted Baked Snap Pea Crisps,25941
+Snacks,2,Original Veggie Straws,17534
+Snacks,3,Sea Salt Pita Chips,17333
+Unknown,1,Organic Riced Cauliflower,9189
+Unknown,2,Peanut Butter Ice Cream Cup,2194
+Unknown,3,Organic Celery Bunch,1845

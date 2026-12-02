@@ -1,0 +1,5 @@
+gap_bucket,orders,pct_of_orders,avg_basket_size,reorder_rate_pct
+1) 0-7 days,1598786,50.92,9.58,67.47
+2) 8-14 days,720588,22.95,10.96,64.43
+3) 15-29 days,474244,15.10,10.64,58.23
+4) 30+ days,346256,11.03,10.04,45.82

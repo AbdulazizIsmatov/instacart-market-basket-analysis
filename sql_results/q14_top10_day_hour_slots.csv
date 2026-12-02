@@ -1,0 +1,11 @@
+slot_rank,day_name,order_hour_of_day,orders,pct_of_orders,avg_basket_size
+1,Monday,10,54719,1.64,10.39
+2,Sunday,14,53077,1.59,11.23
+3,Sunday,15,52538,1.57,11.06
+4,Sunday,13,52414,1.57,11.20
+5,Monday,9,51027,1.52,10.22
+6,Monday,11,50640,1.51,10.40
+7,Sunday,12,50144,1.50,11.23
+8,Sunday,11,49711,1.49,11.35
+9,Sunday,16,48173,1.44,10.96
+10,Sunday,10,47244,1.41,11.49
