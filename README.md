@@ -144,6 +144,7 @@ powerbi/
   check\_values.md            expected value of every card and chart
   theme.json, background.png purple theme and page background
 ```
+AI assistants (Claude, Gemini) were used for guidance, debugging and drafting. I reviewed, ran and verified all queries, measures and findings myself
 
 ## Limitations
 
